@@ -25,16 +25,16 @@ jobs:
             source: Hazelight/Docs-UnrealEngine-Angelscript
             branch: master
 
-          - repo: ryugibo/VibeUE
-            source: kevinpbuckley/VibeUE
-            branch: master
-
           - repo: ryugibo/vscode-unreal-angelscript
             source: Hazelight/vscode-unreal-angelscript
             branch: master
 
           - repo: ryugibo/vscode-unreal-angelscript-formatter
             source: Hazelight/vscode-unreal-angelscript-formatter
+            branch: main
+
+          - repo: ryugibo/PaperZD
+            source: heavybullets/PaperZD
             branch: main
 
     steps:
